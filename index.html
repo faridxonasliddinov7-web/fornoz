@@ -70,12 +70,14 @@
   function heart(){const h=document.createElement('span');h.className='heart';h.textContent=Math.random()>.5?'♥':'♡';h.style.left=Math.random()*100+'%';h.style.fontSize=(14+Math.random()*22)+'px';h.style.animationDuration=(7+Math.random()*6)+'s';document.getElementById('hearts').appendChild(h);setTimeout(()=>h.remove(),14000)}
   setInterval(heart,650);
   document.getElementById('openBtn').addEventListener('click',()=>{document.getElementById('letter').classList.add('show');document.getElementById('question').classList.add('show');document.getElementById('openBtn').style.display='none';document.getElementById('letter').scrollIntoView({behavior:'smooth',block:'nearest'})});
-  document.getElementById('yesBtn').addEventListener('click',()=>{
-    document.getElementById('response').textContent='You just made my heart smile. Thank you, Nozima. ❤️';
-    for(let i=0;i<18;i++)setTimeout(heart,i*90);
-    // Replace YOUR_BOT_USERNAME with your Telegram bot username (without @).
-    setTimeout(()=>{ window.location.href='https://t.me/YOUR_BOT_USERNAME?start=nozima_yes'; },1200);
-  });
+document.getElementById('yesBtn').addEventListener('click',()=>{
+  document.getElementById('response').textContent =
+    'You just made my heart smile. Thank you, Nozima. ❤️';
+
+  for(let i=0;i<18;i++) setTimeout(heart,i*90);
+
+  window.open('https://t.me/faridkh0n', '_blank');
+});
 </script>
 </body>
 </html>
